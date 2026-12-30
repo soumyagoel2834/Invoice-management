@@ -132,9 +132,9 @@ Interested in contributing? Follow these steps:
 
 ## 📞 Contact
 
-**Project Maintainer**: Shrey Varad Dwivedi
-**Email**: 22je0919@iitism.ac.in
-**GitHub**: linkali2004
+**Project Maintainer**: Soumya Goel
+**Email**: soumyagoel2834@gmail.com
+**GitHub**: soumyagoel2834
 
 ---
 
